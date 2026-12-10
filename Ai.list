@@ -123,3 +123,8 @@ DOMAIN-SUFFIX,hf.space
 # > Manus
 DOMAIN-SUFFIX,manus.im
 DOMAIN-SUFFIX,manuscdn.com
+# > Custom - Muse app & Emby panel (added 2026-12-10)
+DOMAIN-SUFFIX,agent.meta.ai
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,tv12.cc.cd
+DOMAIN-SUFFIX,emby-proxy-panel.yingmu5555.workers.dev
